@@ -9,7 +9,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@aws-sdk/client-s3": "^3.414.0",
+    "@aws-sdk/client-s3": "^3.995.0",
     "google-auth-library": "^9.1.0"
   }
 }
